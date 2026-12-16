@@ -7,6 +7,6 @@ services:
       - "4722:4722"
     volumes:
       - znc-data:/znc-data
-    restart: "no"
+    restart: unless-stopped
 volumes:
   znc-data:
